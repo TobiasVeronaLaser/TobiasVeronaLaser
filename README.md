@@ -21,7 +21,9 @@ My work includes:
 - Clinical data harmonisation and concept mapping
 - ETL pipeline development and validation
 - Cross-dataset data fidelity analysis
-- Clinical outcome and label extraction
+- Clinical outcome and label validation
+- Pipeline interoperability and compatibility testing
+- Discrepancy analysis and resolution
 - Reproducible research workflows
 
 Working with clinical datasets such as MIMIC-IV, eICU-CRD, HiRID, and AmsterdamUMCdb.
