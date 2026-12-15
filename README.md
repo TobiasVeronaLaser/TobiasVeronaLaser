@@ -1,78 +1,144 @@
-# Hi there 👋, I'm Tobi 
+# Hi there 👋, I'm Tobi
 
-Welcome to my GitHub profile.  
-I use GitHub for software development, academic work, and long-term personal projects.
+**Research Software Developer | Physics & Computer Science Student**
 
----
+I am a Physics and Computer Science student at the University of Innsbruck and a Research Assistant at the Medical University of Innsbruck.
 
-## 🔭 Current Work
+My academic and professional interests lie at the intersection of software engineering, scientific computing, data engineering, and medical research.
 
-- [**OpenICU**](https://github.com/aidh-ms/OpenICU)  
-  Contributing to a modular ETL and analytics framework for ICU research data.
-
-- [**Mission to Earth**](https://github.com/TobiasVeronaLaser/Mission-to-Earth)  
-  I am developing the digital version of the educational card game *Mission to Earth* in **Godot 4**  
-  (C# + GDScript). My focus is on game logic, UI systems, and overall gameplay structure.
+Beyond research and software development, I am passionate about games, trading card games, and building communities around shared interests.
 
 ---
 
-## 💼 What I Work With
+## 🔬 Research & Professional Work
 
-### Core Technologies
-- Python  
-- C#  
-- GDScript  
-- Java  
-- Git  
-- Polars  
-- SQL / Databases (MySQL)
+### [WeavEHR](https://github.com/aidh-ms/WeavEHR) (formerly OpenICU)
 
-### Web & Backend
-- Django  
-- React.js  
-- Node.js  
-- JavaScript  
-- HTML  
-- CSS  
+Contributing to an open-source Python framework for extracting, transforming, and harmonising intensive care unit (ICU) data across heterogeneous clinical databases.
 
-### Software Engineering & Tooling
-- Software design patterns  
-- Object-oriented programming (OOP)  
-- Software development fundamentals  
-- Flowcharts & procedural diagrams  
-- .NET Framework
+My work includes:
 
-### Game Development
-- Godot 4 (C# + GDScript)
+- Clinical data harmonisation and concept mapping
+- ETL pipeline development and validation
+- Cross-dataset data fidelity analysis
+- Clinical outcome and label extraction
+- Reproducible research workflows
 
-### Other
-- Microsoft Office  
-- AutoCAD 2019  
-- English  
-- German  
+Working with clinical datasets such as MIMIC-IV, eICU-CRD, HiRID, and AmsterdamUMCdb.
 
 ---
 
-## 📚 What You’ll Find Here
-- Software and tooling projects  
-- Game development prototypes  
-- LaTeX repositories for university-related work  
-- Internal experiments and smaller utilities
+## 🚀 Selected Projects
+
+### [Mission to Earth](https://www.onestone-studios.com/MtE) — OneStone Studios
+
+Developing a digital adaptation of the educational card game *Mission to Earth* by OneStone Studios using Godot 4 with C# and GDScript.
+
+My focus is on:
+
+- Game logic and mechanics
+- Software architecture
+- User interface systems
+- Digital adaptation of physical game rules
+
+The source code is maintained in a private repository.
 
 ---
 
-## 🧠 What I’m Exploring
-- Data engineering and pipeline design  
-- Game-logic architecture and UI systems  
+## 🛠️ Technologies & Tools
+
+| Area | Technologies |
+|---|---|
+| Programming Languages | Python, C#, Java, GDScript, JavaScript |
+| Data Engineering | Polars, SQL, MySQL, Parquet, YAML |
+| Web Development | Django, React, Node.js, HTML, CSS |
+| Game Development | Godot 4, .NET |
+| Development Tools | Git, GitHub, GitLab, Linux |
+| Scientific Computing | LaTeX, High-Performance Computing (HPC) |
+| Software Engineering | Software Architecture, Design Patterns, OOP, UML |
+
+---
+
+## 🎓 Academic & Professional Background
+
+### University of Innsbruck
+
+- Physics
+- Computer Science
+
+### Medical University of Innsbruck
+
+- Research Assistant
+- Research software development
+- Clinical data engineering
+
+---
+
+## 🧠 Research & Technical Interests
+
 - Scientific computing
+- Clinical data engineering
+- Medical informatics
+- Data harmonisation and interoperability
+- Reproducible research
+- Software architecture
+- Computational physics
+
+---
+
+## 🤝 Community & Leadership
+
+### Student Representative — Physics (StV Physik)
+
+Serving as a student representative at the University of Innsbruck, representing the interests of physics students and contributing to student initiatives and academic community activities.
+
+### Buddy Mentoring — University of Innsbruck
+
+Supporting new students in navigating university life, connecting with fellow students, and settling into their studies.
+
+### DECK Innsbruck — Trading Card Game Club
+
+Leading a university trading card game club at the University of Innsbruck.
+
+My involvement includes:
+
+- Community building and management
+- Organisation of gaming events and regular meetups
+- Promotion of trading card games within the university community
+- Creating a welcoming environment for casual and competitive players
+
+---
+
+## 🎲 Personal Interests
+
+Outside of my academic and professional work, I enjoy:
+
+- Magic: The Gathering (MTG)
+- Commander & Competitive Commander (cEDH)
+- Trading card games and deckbuilding
+- Board games and tabletop gaming
+- Strategy games
+- Game design and mechanics
+- Warhammer 40,000
+
+I am particularly interested in the interaction between game mechanics, strategic decision-making, and complex rule systems.
+
+---
+
+## 📚 What You'll Find Here
+
+- Software development and tooling projects
+- Scientific computing and data engineering projects
+- Game development prototypes
+- LaTeX repositories for academic work
+- Personal experiments and smaller utilities
 
 ---
 
 ## 📫 Contact
-- GitHub: WIP  
-- Email: WIP  
-- LinkedIn: WIP
+
+Feel free to reach out regarding research, software development, game development, or open-source collaboration.
 
 ---
 
-More content will follow as my projects evolve.
+*This profile evolves alongside my academic, professional, and personal projects.*
