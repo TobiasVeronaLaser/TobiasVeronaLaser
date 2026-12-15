@@ -4,7 +4,7 @@
 
 I am a Physics and Computer Science student at the University of Innsbruck and a Research Assistant at the Medical University of Innsbruck.
 
-My academic and professional interests lie at the intersection of software engineering, scientific computing, data engineering, and medical research.
+My academic and professional interests lie at the intersection of software engineering, scientific computing, and data engineering, with a particular interest in solving complex technical and scientific problems.
 
 Beyond research and software development, I am passionate about games, trading card games, and building communities around shared interests.
 
